@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#container{
+    border: 1px solid red;
+    height: 100vh;
+    background: red;
+    background-image: url(./spmimg.png);
+    background-repeat: no-repeat;
+    background-position: top;  
+}
+
+#container h1{
+    color: white;
+    text-align: center;
+    font-size: 100px;
+}
+
+#container p{
+    color: bisque;
+    text-align: center;
+    font-size: medium;
+}
+
+#gradient-circle{
+    height: 100vh;
+    background: radial-gradient(#eb8005,#FF572A,#FFA800,#0af855,#0192DF,#4F3FB4,#5D008A,#9701F0);
+}

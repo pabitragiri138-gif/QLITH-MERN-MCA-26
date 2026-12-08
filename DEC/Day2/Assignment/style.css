@@ -1,0 +1,62 @@
+#container{
+    border: 2px solid #262161;
+    background-color: #B9E2FD;
+}
+#container a{
+    border: 2px solid #262161;
+    background-color: aliceblue;
+}
+#about-me{
+    border: 2px solid #262161;
+    background-color: bisque;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+
+}
+#about-me p{
+    text-align:left;
+    font-size: 18px;
+}
+#about-me img{
+    border: 2px solid #262161;
+    object-fit: cover;
+}
+.skill-ss{
+    border: 2px solid #262161;
+    background-color: #D3ECFF;
+    width: fit-content;
+    font-size: 30px;
+}
+.skill-ss span{
+    border: 2px solid #262161;
+    font-size: 30px;
+    background-color: #D4C2FA;
+    
+}
+.hobbies{
+    border: 2px solid #262161;
+    background-color: #F9DBE9;
+    width: fit-content;
+    font-size: 30px ;
+}
+.hobbies span{
+    border: 2px solid #262161;
+    font-size: 30px;
+    background-color: aliceblue;
+
+}
+.contact{
+    border: 2px solid #262161;
+    background-color: lightgreen;
+}
+.contact h2{
+    text-align:center;
+}
+.contact button{
+    background-color: #6E398D;
+}
+.Pabitra{
+    border: 2px solid #262161;
+    background-color: #BAE3FE;
+}
