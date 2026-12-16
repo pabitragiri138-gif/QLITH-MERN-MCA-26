@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.Flex-container{
+    border: 2px solid red;
+    background-color: rgb(160, 202, 237);
+    display: flex;
+
+    /* flex-direction: column; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+
+    /* justify-content: flex-start; */
+    /* justify-content: flex-end; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    /* justify-content: space-evenly; */
+    /* justify-content: center; */
+
+    /* height: 500px ;
+    align-items: center;
+    align-items: baseline;
+    align-items: end; */
+
+    /* flex-wrap: nowrap; */
+    /* flex-wrap: wrap; */
+    /* flex-wrap: wrap-reverse; */
+
+    /* row-gap: 20px;
+    column-gap: 5px; */
+
+    gap: 20px 5px;
+    gap: 5px;
+
+}
+
+.flex-container-child{
+    border: 2px solid green;
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
+
+.grow-container{
+    border: 2px solid green;
+    background-color: aquamarine;
+    display: flex;
+}
+
+.grow-child-container{
+    height: 100px;
+    width: 100px;
+    border: 1px solid red;
+}
+
+.grow-child-container:first-child{
+    background-color: yellow;
+    flex-grow: 1;
+}
+
+.grow-child-container:nth-child(2){
+    background-color: red;
+    flex-grow: 4;
+}
+
+.grow-child-container:last-child{
+    background-color: blueviolet;
+    flex-grow: 1;
+}
+
+.srink-container{
+    border: 2px solid red;
+    background-color: aquamarine;
+    display: flex;
+}
+
+.srink-child-container{
+    border: 2px solid green;
+    height: 100px;
+    width: 100px;
+}
+
+.srink-child-container:first-child{
+    background-color: rgb(60, 185, 38);
+    flex-shrink: 1;
+}
+
+.srink-child-container:nth-child(2){
+    background-color: fuchsia;
+    flex-shrink: 4;
+}
+
+.srink-child-container:last-child{
+    background-color: goldenrod;
+    flex-shrink: 1;
+}
+
+.order-container{
+    border: 2px solid red;
+    background-color: aquamarine;
+    display: flex;
+}
+
+.order-child-container{
+    border: 2px solid rgb(31, 39, 202);
+    height: 100px;
+    width: 100px;
+}
+
+.order-child-container:first-child{
+    background-color: rgb(19, 199, 244);
+    order: 1;
+}
+
+.order-child-container:nth-child(2){
+    background-color: rgb(217, 231, 18);
+   order: 5;
+}
+
+.order-child-container:last-child{
+    background-color: rgb(49, 3, 44);
+   order: 3;
+}

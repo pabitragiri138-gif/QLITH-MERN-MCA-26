@@ -1,0 +1,64 @@
+/* .container{
+    border: 1px solid red;
+}
+
+.container p{
+    background-color: yellow;
+}
+
+.container >p{
+    background-color: blue;
+}
+
+.container >p ~ h1{
+    background-color: brown;
+} */
+
+/* button:hover{
+    background-color: red;
+    border: 5px solid yellow;
+}
+
+.container p:first-child{
+    background-color: yellow;
+}
+
+.container p:last-child{
+    background-color: green;
+}
+
+.container p:nth-child(3){
+    background-color: purple;
+}
+
+.container p:nth-child(even){
+    background-color: blue;
+}
+
+.container p:nth-child(odd){
+    background-color: chartreuse;
+} */
+
+#id-selctors {
+    /* border: 2px solid red; */
+}
+
+#id-selctors p::before{
+    /* content: "This content from css";
+    background-color: rgb(95, 239, 95); */
+}
+
+#id-selctors p::after{
+    /* content: "this is the end";
+    background-color: rgb(124, 62, 182); */
+}
+
+#id-selectors p::first-line{
+    background-color: greenyellow;
+ }
+ #id-selectors p::first-letter{
+    font-size: 100px;
+ }
+ #id-selectors input::placeholder{
+    background-color: blue;
+ }

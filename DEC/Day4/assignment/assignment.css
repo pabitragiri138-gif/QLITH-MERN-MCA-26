@@ -45,6 +45,10 @@ h1{
     height: 500px;
     background: radial-gradient(#FF7169,#FE8D4F,#FE9C45,#F27C3F,#D73833,#C51034,#8F1C8A,#7B20A6,#6028CF);
 }
+.gradient2{
+    height: 500px;
+    background: linear-gradient(316deg, blue, rgb(111, 226, 111), white);
+}
 #gradient-conic{
     height: 500px;
     background: conic-gradient(#FF2803,#FD6502,#FE9801,#FD9900,#FFD601,#FFD900,#F2FC05,#BFDE02,#389D01,#02339C,#0B02ED,#3901A3,#78259E,#BF5DCE);
